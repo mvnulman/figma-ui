@@ -39,6 +39,7 @@
     ]
   },
   "resolutions": {
-    "@babel/helper-compilation-targets": "^7.29.17"
+    "@babel/helper-compilation-targets": "^7.29.17",
+    "@babel/core": "^7.29.17"
   }
 }
